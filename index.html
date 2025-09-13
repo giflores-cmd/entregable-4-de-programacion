@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+    <!--ESTE ES EL ENCABEZADO-->
+<head>
+<title>Indobox Games</title>
+<!--AQUI ESTAN LOS METADATOS-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Gahel Flores">
+<meta name="Copyright" content="c 2025 Indobox Games">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open Sans">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+h1,h2,h3,h4,h5,h6 {font-family: "Oswald"}
+body {font-family: "Open Sans"}
+</style>
+</head>
+<body class="w3-light-grey">
+
+<!-- Navigation bar with social media icons -->
+<div class="w3-bar w3-black w3-hide-small">
+  <a href="#" class="w3-bar-item w3-button"><i class="fa fa-facebook-official"></i></a>
+  <a href="#" class="w3-bar-item w3-button"><i class="fa fa-instagram"></i></a>
+  <a href="#" class="w3-bar-item w3-button"><i class="fa fa-snapchat"></i></a>
+  <a href="#" class="w3-bar-item w3-button"><i class="fa fa-flickr"></i></a>
+  <a href="#" class="w3-bar-item w3-button"><i class="fa fa-twitter"></i></a>
+  <a href="#" class="w3-bar-item w3-button"><i class="fa fa-linkedin"></i></a>
+  <a href="#" class="w3-bar-item w3-button w3-right"><i class="fa fa-search"></i></a>
+</div>
+  
+<div class="w3-content" style="max-width:1600px">
+
+  <!-- Header -->
+  <header class="w3-container w3-center w3-padding-48 w3-white">
+    <h1 class="w3-xxxlarge"><b>INDOBOX GAMES</b></h1>
+    <h6>Bienvenido a <span class="w3-tag">nuestro mundo gamer</span></h6>
+  </header>
+
+  <!-- Image header -->
+  <header class="w3-display-container w3-wide" id="home">
+    <img class="w3-image" src="img/port-3.jpg" alt="indobox portada" width="1600" height="1060">
+    <div class="w3-display-left w3-padding-large">
+      <h1 class="w3-text-white">Bienvenido</h1>
+      <h1 class="w3-jumbo w3-text-white w3-hide-small"><b>INDOBOX GAMES</b></h1>
+      <h6><button class="w3-button w3-white w3-padding-large w3-large w3-opacity w3-hover-opacity-off" onclick="document.getElementById('subscribe').style.display='block'">CONTACTO</button></h6>
+    </div>
+  </header>
+
+  <!-- Grid -->
+  <div class="w3-row w3-padding w3-border">
+
+    <!-- Blog entries -->
+    <div class="w3-col l8 s12">
+    
+      <!-- Blog entry -->
+      <div class="w3-container w3-white w3-margin w3-padding-large">
+        <div class="w3-center">
+          <h3>Sobre nosotros</h3>
+          <h5>Historia de la empresa, <span class="w3-opacity">2025</span></h5>
+        </div>
+
+        <div class="w3-justify">
+          <img src="img/Equipo creativo.jpg" alt="Equipo creativo" style="width:100%" class="w3-padding-16">
+          <p><strong>Indobox Games</strong> es un estudio independiente de desarrollo de videojuegos. Creamos experiencias interactivas únicas que mezclan arte, música y narrativa. Nuestro objetivo es llevar la diversión y la creatividad a otro nivel.</p>
+          <p>Desde aventuras épicas hasta juegos casuales, trabajamos con pasión en cada detalle. Nuestra misión es conectar a los jugadores con historias emocionantes y mundos llenos de imaginación.</p>
+          <p class="w3-left"><button class="w3-button w3-white w3-border" onclick="likeFunction(this)"><b><i class="fa fa-thumbs-up"></i> Like</b></button></p>
+          <p class="w3-right"><button class="w3-button w3-black" onclick="myFunction('demo1')" id="myBtn"><b>Replies  </b> <span class="w3-tag w3-white">1</span></button></p>
+          <p class="w3-clear"></p>
+          <div class="w3-row w3-margin-bottom" id="demo1" style="display:none">
+            <hr>
+              <div class="w3-col l2 m3">
+                <img src="img/gorje.webp" style="width:90px;">
+              </div>
+              <div class="w3-col l10 m9">
+                <h4>George <span class="w3-opacity w3-medium">Comentario</span></h4>
+                <p>¡Gran proyecto! Estoy esperando su próximo videojuego.</p>
+              </div>
+          </div>
+        </div>
+      </div>
+      <hr>
+
+      <!-- Blog entry -->
+      <div class="w3-container w3-white w3-margin w3-padding-large">
+        <div class="w3-center">
+          <h3>Nuestro próximo lanzamiento</h3>
+          <h5><span class="w3-opacity">Próximamente en 2025</span></h5>
+        </div>
+
+        <div class="w3-justify">
+          <img src="img/dark horizont.png" alt="Game Concept" style="width:100%" class="w3-padding-16">
+          <p><strong>Dark Horizons</strong> será nuestro videojuego más ambicioso hasta ahora. Combina exploración, batallas y una historia profunda que atrapará a los jugadores desde el primer momento.</p>
+          <p>Estamos trabajando con tecnología de última generación para brindar gráficos inmersivos y jugabilidad fluida. ¡Prepárate para una nueva aventura!</p>
+        </div>
+      </div>
+
+      <!-- Blog entry -->
+      <div class="w3-container w3-white w3-margin w3-padding-large">
+        <div class="w3-center">
+          <h3>Eventos y comunidad</h3>
+          <h5><span class="w3-opacity">Actualizado 2025</span></h5>
+        </div>
+
+        <div class="w3-justify">
+          <img src="img/eventos.webp" alt="Gamers Event" style="width:100%" class="w3-padding-16">
+          <p><strong>No te lo pierdas:</strong> Estaremos presentes en la próxima Expo Gamer México, mostrando demos jugables y compartiendo con la comunidad.</p>
+          <p>Creemos que los videojuegos son más que entretenimiento: son una forma de unir personas y crear nuevas amistades alrededor del mundo.</p>
+        </div>
+      </div>
+      
+    <!-- END BLOG ENTRIES -->
+    </div>
+
+    <!-- About/Information menu -->
+    <div class="w3-col l4">
+      <!-- About Card -->
+      <div class="w3-white w3-margin">
+        <img src="img/Nuestro equipo.jpeg" alt="Equipo Indobox" style="width:100%" class="w3-grayscale">
+        <div class="w3-container w3-black">
+          <h4>Quiénes somos</h4>
+          <p>Somos un grupo de desarrolladores apasionados por los videojuegos. Nos encanta crear experiencias que hagan soñar, reír y disfrutar a los jugadores de todas las edades.</p>
+        </div>
+      </div>
+      <hr>
+
+      <!-- Posts -->
+      <div class="w3-white w3-margin">
+        <div class="w3-container w3-padding w3-black">
+          <h4>Proyectos populares</h4>
+        </div>
+        <ul class="w3-ul w3-hoverable w3-white">
+          <li class="w3-padding-16">
+            <img src="img/aventuras.jpeg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
+            <span class="w3-large">Pixel Quest</span>
+            <br>
+            <span>Aventura retro</span>
+          </li>
+          <li class="w3-padding-16">
+            <img src="img/carreras.jpeg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
+            <span class="w3-large">Cyber Rush</span>
+            <br>
+            <span>Carreras futuristas</span>
+          </li>
+          <li class="w3-padding-16">
+            <img src="img/accion.jpeg" alt="Image" class="w3-left w3-margin-right" style="width:50px">
+            <span class="w3-large">Galaxy Defender</span>
+            <br>
+            <span>Acción espacial</span>
+          </li>
+        </ul>
+      </div>
+      <hr>
+
+      <!-- Advertising -->
+      <div class="w3-white w3-margin">
+        <div class="w3-container w3-padding w3-black">
+          <h4>Publicidad</h4>
+        </div>
+        <div class="w3-container w3-white">
+          <div class="w3-container w3-display-container w3-light-grey w3-section" style="height:200px">
+            <span class="w3-display-middle">Espacio para tu anuncio</span>
+          </div>
+        </div>
+      </div>
+      <hr>
+
+      <!-- Tags -->
+      <div class="w3-white w3-margin">
+        <div class="w3-container w3-padding w3-black">
+          <h4>Tags</h4>
+        </div>
+        <div class="w3-container w3-white">
+          <p>
+            <span class="w3-tag w3-black w3-margin-bottom">Videojuegos</span> 
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Indie</span> 
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Acción</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Aventura</span> 
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">RPG</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Comunidad</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Eventos</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Tecnología</span>
+            <span class="w3-tag w3-light-grey w3-small w3-margin-bottom">Desarrollo</span>
+          </p>
+        </div>
+      </div>
+      <hr>
+
+      <!-- Inspiration -->
+      <div class="w3-white w3-margin">
+        <div class="w3-container w3-padding w3-black">
+          <h4>Inspiración</h4>
+        </div>
+        <div class="w3-row-padding w3-white">
+          <div class="w3-col s6">
+            <p><img src="img/ciudad futurista inspiracion.png" alt="Concept art" style="width:100%"></p>
+            <p><img src="img/equipo diseñando.png" alt="Equipo creativo" style="width:100%"></p>
+          </div>
+          <div class="w3-col s6">
+            <p><img src="img/personaje peleando.png" alt="Diseño de personajes" style="width:100%" class="w3-grayscale"></p>
+            <p><img src="img/WhatsApp Image 2025-09-12 at 9.48.07 p.m..jpeg" alt="Reunión creativa" style="width:100%"></p>
+         </div>
+        </div>
+      </div>
+      <hr>
+
+      <div class="w3-white w3-margin">
+        <div class="w3-container w3-padding w3-black">
+          <h4>Síguenos</h4>
+        </div>
+        <div class="w3-container w3-xlarge w3-padding">
+          <i class="fa fa-facebook-official w3-hover-opacity"></i>
+          <i class="fa fa-instagram w3-hover-opacity"></i>
+          <i class="fa fa-snapchat w3-hover-opacity"></i>
+          <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+          <i class="fa fa-twitter w3-hover-opacity"></i>
+          <i class="fa fa-linkedin w3-hover-opacity"></i>
+        </div>
+      </div>
+      <hr>
+      
+      <!-- Subscribe -->
+      <div class="w3-white w3-margin">
+        <div class="w3-container w3-padding w3-black">
+          <h4>Suscríbete</h4>
+        </div>
+        <div class="w3-container w3-white">
+          <p>Ingresa tu correo para recibir noticias sobre nuestros videojuegos y próximos lanzamientos.</p>
+          <p><input class="w3-input w3-border" type="text" placeholder="Enter e-mail" style="width:100%"></p>
+          <p><button type="button" onclick="document.getElementById('subscribe').style.display='block'" class="w3-button w3-block w3-red">Suscribirme</button></p>
+        </div>
+      </div>
+
+    <!-- END About/Intro Menu -->
+    </div>
+
+  <!-- END GRID -->
+  </div>
+
+<!-- END w3-content -->
+</div>
+
+<!-- Subscribe Modal -->
+<div id="subscribe" class="w3-modal w3-animate-opacity">
+  <div class="w3-modal-content" style="padding:32px">
+    <div class="w3-container w3-white">
+      <i onclick="document.getElementById('subscribe').style.display='none'" class="fa fa-remove w3-transparent w3-button w3-xlarge w3-right"></i>
+      <h2 class="w3-wide">SUSCRÍBETE</h2>
+      <p>Únete a nuestra comunidad gamer y recibe noticias exclusivas sobre nuevos juegos y eventos.</p>
+      <p><input class="w3-input w3-border" type="text" placeholder="Enter e-mail"></p>
+      <button type="button" class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom" onclick="document.getElementById('subscribe').style.display='none'">Suscribirme</button>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="w3-container w3-dark-grey" style="padding:32px">
+  <a href="#" class="w3-button w3-black w3-padding-large w3-margin-bottom"><i class="fa fa-arrow-up w3-margin-right"></i>Subir</a>
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+</footer>
+
+<script>
+// Toggle between hiding and showing blog replies/comments
+document.getElementById("myBtn").click();
+function myFunction(id) {
+  var x = document.getElementById(id);
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+
+function likeFunction(x) {
+  x.style.fontWeight = "bold";
+  x.innerHTML = "✓ Liked";
+}
+</script>
+<link rel="stylesheet" href="style.css">
